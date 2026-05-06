@@ -1,7 +1,7 @@
 import axios, { AxiosError, type InternalAxiosRequestConfig } from "axios";
 
 export const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_BASE_URL ?? "https://sriram-ias-backend.onrender.com";
+  process.env.NEXT_PUBLIC_API_BASE_URL ?? "https://student-backend-sriramias.onrender.com";
 
 export const TOKEN_STORAGE_KEY = "sriram_access_token";
 
@@ -18,7 +18,7 @@ export const setStoredToken = (token: string | null): void => {
 
 const apiClient = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 20000,
+  timeout: 60000,
   headers: { "Content-Type": "application/json" },
 });
 
